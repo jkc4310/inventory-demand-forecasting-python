@@ -1,0 +1,14 @@
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\bin\Debug\net10.0\helloworld.exe
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\bin\Debug\net10.0\helloworld.deps.json
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\bin\Debug\net10.0\helloworld.runtimeconfig.json
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\bin\Debug\net10.0\helloworld.dll
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\bin\Debug\net10.0\helloworld.pdb
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\obj\Debug\net10.0\helloworld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\obj\Debug\net10.0\helloworld.AssemblyInfoInputs.cache
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\obj\Debug\net10.0\helloworld.AssemblyInfo.cs
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\obj\Debug\net10.0\helloworld.csproj.CoreCompileInputs.cache
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\obj\Debug\net10.0\helloworld.dll
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\obj\Debug\net10.0\refint\helloworld.dll
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\obj\Debug\net10.0\helloworld.pdb
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\obj\Debug\net10.0\helloworld.genruntimeconfig.cache
+C:\Users\jkc43\Desktop\vs code\vs code\helloworld\obj\Debug\net10.0\ref\helloworld.dll

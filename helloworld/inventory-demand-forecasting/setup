@@ -1,0 +1,8 @@
+inventory-demand-forecasting/
+│
+├── data/
+│   └── inventory_data.csv
+│
+├── forecasting.py
+├── requirements.txt
+└── README.md
